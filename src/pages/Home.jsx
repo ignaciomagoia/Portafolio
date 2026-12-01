@@ -4,24 +4,34 @@ import { projects } from "../data/projects";
 
 const SKILLS = [
   "Go",
-  "Python (básico)",
-  "C++",
+  "Python",
+  "Java",
   "HTML",
   "CSS",
   "JavaScript",
+  "TypeScript",
   "React",
+  "Next.js",
+  "Vite",
+  "Tailwind CSS",
+  "Node.js",
+  "FastAPI",
   "MongoDB",
   "MySQL",
+  "PostgreSQL",
+  "Supabase",
+  "Pandas",
   "Git",
   "GitHub",
   "Docker",
-  "RabbitMQ (básico)",
-  "Solr (básico)",
+  "GitHub Actions",
+  "Postman",
+  "Vercel",
 ];
 
 const CONTACT = {
-  email: "ignaciomagoiia@hotmail.com",
-  linkedin: "https://www.linkedin.com/in/ignacio-magoia-8434b2288/",
+  email: "magoiaignacio21@gmail.com",
+  linkedin: "https://www.linkedin.com/in/ignacio-magoia",
   github: "https://github.com/ignaciomagoia",
 };
 
@@ -57,11 +67,12 @@ const Home = () => {
               Portafolio
             </p>
             <h1 className="text-4xl font-semibold leading-tight text-white sm:text-5xl">
-              IGNACIO MAGOIA — Desarrollador Junior
+              IGNACIO MAGOIA — Desarrollador de Software
             </h1>
             <p className="max-w-2xl text-lg text-slate-300">
-              Desarrollador web junior. Interesado en arquitectura de software
-              y sistemas distribuidos.
+              Desarrollador de software y analista de datos con experiencia en
+              aplicaciones web y tableros de gestión. Interesado en
+              arquitecturas de sistemas, inteligencia artificial y datos.
             </p>
             <div className="flex flex-wrap gap-3">
               <Link to="/projects" className="btn btn-primary">
@@ -114,7 +125,10 @@ const Home = () => {
             <p className="text-xs uppercase tracking-[0.3em] text-slate-400">
               2022 — Actualidad
             </p>
-            <p className="text-sm text-slate-300">5° año en curso</p>
+            <p className="text-sm text-slate-300">
+              Materias aprobadas en su totalidad. Tesis de grado pendiente de
+              presentación.
+            </p>
           </div>
           <div>
             <p className="text-sm font-semibold text-slate-100">
@@ -131,14 +145,51 @@ const Home = () => {
       </section>
 
       <section className="mx-auto max-w-6xl px-4 pb-16 sm:px-6">
+        <h2 className="section-title">Experiencia</h2>
+        <div className="card mt-6 space-y-3">
+          <div>
+            <p className="text-sm font-semibold text-slate-100">
+              Ministerio de Seguridad de la Provincia de Córdoba
+            </p>
+            <p className="text-sm text-slate-300">
+              Desarrollador de Software y Analista de Datos
+            </p>
+          </div>
+          <ul className="space-y-2 text-sm text-slate-300">
+            <li className="flex gap-2">
+              <span className="mt-1 h-1.5 w-1.5 rounded-full bg-slate-400" />
+              <span>
+                Desarrollo de aplicaciones web y tableros de gestión para el
+                programa Ojos en Alerta.
+              </span>
+            </li>
+            <li className="flex gap-2">
+              <span className="mt-1 h-1.5 w-1.5 rounded-full bg-slate-400" />
+              <span>
+                Procesamiento y visualización de datos con indicadores
+                estadísticos y gráficos interactivos.
+              </span>
+            </li>
+            <li className="flex gap-2">
+              <span className="mt-1 h-1.5 w-1.5 rounded-full bg-slate-400" />
+              <span>
+                Implementación de herramientas de auditoría y seguimiento
+                operativo con React, JavaScript y Vercel.
+              </span>
+            </li>
+          </ul>
+        </div>
+      </section>
+
+      <section className="mx-auto max-w-6xl px-4 pb-16 sm:px-6">
         <h2 className="section-title">Sobre mí</h2>
         <div className="card mt-6">
           <p className="max-w-3xl text-sm leading-relaxed text-slate-300">
-            Soy desarrollador junior y estudiante de Ingeniería en Sistemas. Me
-            interesa la arquitectura de software, el desarrollo backend en Go y
-            la construcción de aplicaciones web con React. Disfruto trabajar en
-            proyectos prácticos y aprender tecnologías nuevas construyendo
-            sistemas reales.
+            Soy desarrollador de software y estudiante avanzado de Ingeniería
+            en Sistemas de Información, con materias aprobadas en su totalidad
+            y tesis de grado pendiente. Trabajo con aplicaciones Full Stack,
+            APIs, bases de datos y soluciones de datos. Me interesa construir
+            sistemas claros, útiles y escalables.
           </p>
         </div>
       </section>
